@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator </title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="calculator">
+    <!-- Toggle Switch -->
+    <div class="toggle">
+      <label class="switch">
+        <input type="checkbox" id="modeToggle">
+        <span class="slider"></span>
+      </label>
+      <span id="mode">Scientfic Mode</span>
+    </div>
+
+    <!-- Display -->
+    <input type="text" id="display" disabled>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <!-- Row 1 -->
+      <button onclick="clearDisplay()" class="red">C</button>
+      <button onclick="del()" class="red">>DEL</button>
+      <button onclick="insert('%')" class="color">%</button>
+      <button onclick="insert('/')" class="color">÷</button>
+
+      <!-- Row 2 -->
+      <button onclick="insert('7')">7</button>
+      <button onclick="insert('8')">8</button>
+      <button onclick="insert('9')">9</button>
+      <button onclick="insert('*')" class="color">×</button>
+
+      <!-- Row 3 -->
+      <button onclick="insert('4')">4</button>
+      <button onclick="insert('5')">5</button>
+      <button onclick="insert('6')">6</button>
+      <button onclick="insert('-')" class="color">−</button>
+
+      <!-- Row 4 -->
+      <button onclick="insert('1')">1</button>
+      <button onclick="insert('2')">2</button>
+      <button onclick="insert('3')">3</button>
+      <button onclick="insert('+')" class="color">+</button>
+
+      <!-- Row 5 -->
+      <button onclick="insert('0')">0</button>
+      <button onclick="insert('.')">.</button>
+      <button class="equal" onclick="calculate()">=</button>
+
+
+
+      <!-- Scientific Buttons -->
+      <button class="scientific" onclick="insert('sin(')">sin</button>
+      <button class="scientific" onclick="insert('cos(')">cos</button>
+      <button class="scientific" onclick="insert('tan(')">tan</button>
+      <button class="scientific" onclick="insert('√(')">√</button>
+      <button class="scientific" onclick="insert('log(')">log</button>
+      <button class="scientific" onclick="insert('ln(')">ln</button>
+      <button class="scientific" onclick="insert('^')">xʸ</button>
+      <button class="scientific" onclick="insert('π')">π</button>
+      <button class="scientific" onclick="insert('e')">e</button>
+      <button class="scientific" onclick="insert(')')">(</button>
+      <button class="scientific" onclick="insert(')')">)</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
